@@ -2,7 +2,7 @@
 #
 # This is a script to check if lab dependencies are installed.
 
-COMMANDS_TO_BE_CHECKED=('docker' 'ip')
+#COMMANDS_TO_BE_CHECKED=('docker' 'ip')
 CHECK_PASSED=0
 RED="\e[31m"
 GREEN="\e[32m"
@@ -51,5 +51,7 @@ if [[ $CHECK_PASSED == "0" ]]; then
 Dockerfile'ı build yapmaya geçebilirsiniz.${END}"
 elif [[ $CHECK_PASSED == "1"  ]]; then
 	echo -e "${RED}Program kontrolü sorunlar buldu.
+Docker indirmemişseniz aşağıdaki linkten distronuz için indirme yöntemlerini görebilirsiniz.
+https://docs.docker.com/engine/install/
 Lütfen programların hepsinin inmiş ve çalışıyor olduğunu kontrol edin.${END}"
 fi
